@@ -12,7 +12,7 @@ This github was created to document my growth process & as a place for trial & e
 - React
 
 ## ✨ A Little About Me
-I enjoy looking through meme, and I love reading & watching actions anime. My current favorite is Solo Levelling, Kaiju no.8, Chainsaw Man, Absolute Regression, Killer Peter and more... My favorite books are Man Search for Meaning by Viktor E. Frankl, Meditations by Marcus Aurelius & Time of Your Life by Cecelia Ahern.
+I enjoy looking through meme & someatimes I read. My favorite books are Man Search for Meaning by Viktor E. Frankl, Meditations by Marcus Aurelius & Time of Your Life by Cecelia Ahern.
 
 Connect with me through GitHub, Linkedin or Behance. See you! 👋
 <!--
