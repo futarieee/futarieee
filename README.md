@@ -4,7 +4,7 @@
 I'm a UI/UX Designer who is currently learning Code.
 
 ## ✨ A Little About Me
-I enjoy looking through meme & someatimes I read. My favorite books are Man Search for Meaning by Viktor E. Frankl, Meditations by Marcus Aurelius & Time of Your Life by Cecelia Ahern.
+I enjoy looking through meme & sometimes I read. My favorite books are Man Search for Meaning by Viktor E. Frankl, Meditations by Marcus Aurelius & Time of Your Life by Cecelia Ahern.
 
 Connect with me through GitHub, Linkedin or Behance. See you! 👋
 <!--
