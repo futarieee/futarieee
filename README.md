@@ -1,15 +1,7 @@
 ## Hi, I'm Felika 👋
 
 ## 🙋‍♀️About Me
-I'm a UI/UX Designer who is currently learning Code, primarily aiming to understand Front-End & Full-Stack.
-I have a vision to be able to build immersive interactive website.
-This github was created to document my growth process and as a place for trial & error. 
-
-## ✨ Skills Stack
-- UI/UX Design
-- 3D
-- HTML CSS, Javascript
-- React
+I'm a UI/UX Designer who is currently learning Code.
 
 ## ✨ A Little About Me
 I enjoy looking through meme & someatimes I read. My favorite books are Man Search for Meaning by Viktor E. Frankl, Meditations by Marcus Aurelius & Time of Your Life by Cecelia Ahern.
