@@ -1,7 +1,5 @@
 ## Hi, I'm Felika 👋
-
-## 🙋‍♀️About Me
-I'm a UI/UX Designer who is currently learning Code.
+I'm a UI/UX Designer who is interested in learning code.
 
 ## ✨ A Little About Me
 I enjoy looking through meme & sometimes I read. My favorite books are Man Search for Meaning by Viktor E. Frankl, Meditations by Marcus Aurelius & Time of Your Life by Cecelia Ahern.
